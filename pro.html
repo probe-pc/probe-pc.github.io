@@ -63,10 +63,10 @@
 
       <!-- ======================================================== plans -->
       <!--
-        Prices: replace each "Soon" below with the price (for example ₦2,500),
-        then change data-ready="false" to "true" on <section id="plans">.
+        Prices in naira. data-ready="false" on <section id="plans"> shows
+        "Prices are being set" and mutes them instead.
       -->
-      <section class="light" id="plans" data-ready="false">
+      <section class="light" id="plans" data-ready="true">
         <div class="frame plans-head">
           <p class="eyebrow reveal" data-reveal><svg viewBox="0 0 24 24"><use href="#i-check" /></svg>Plans</p>
           <h2 class="h2 reveal" data-reveal>Free to check.<br />Pro when it <span class="accent">matters</span>.</h2>
@@ -75,7 +75,7 @@
         <div class="frame plans">
           <article class="plan reveal" data-reveal>
             <h3>Free</h3>
-            <p class="price"><b>0</b></p>
+            <p class="price"><b>₦0</b></p>
             <p class="body">Everything you need for a first look.</p>
             <ul class="ticks">
               <li>Full scan and condition score</li>
@@ -94,9 +94,9 @@
             <span class="plan-flag">For buyers</span>
             <h3>Pro</h3>
             <div class="options">
-              <div class="option"><span>7-day pass</span><b data-price="pass">Soon</b><small>One purchase, one week</small></div>
-              <div class="option"><span>Monthly</span><b data-price="month">Soon</b><small>For regular buyers</small></div>
-              <div class="option"><span>Yearly</span><b data-price="year">Soon</b><small>Best value</small></div>
+              <div class="option"><span>7-day pass</span><b data-price="pass">₦2,000</b><small>One purchase, one week</small></div>
+              <div class="option"><span>Monthly</span><b data-price="month">₦4,500</b><small>For people who buy and sell often</small></div>
+              <div class="option"><span>Yearly</span><b data-price="year">₦35,000</b><small>Best value: 12 months for the price of about 8</small></div>
             </div>
             <p class="body">Everything in Free, plus the six measured tests:</p>
             <ul class="ticks pro">
@@ -114,7 +114,8 @@
           <article class="plan reveal" data-reveal style="--d: 0.16s">
             <span class="plan-flag dark">For businesses</span>
             <h3>Shop</h3>
-            <p class="price"><b data-price="shop">Soon</b><small>per technician</small></p>
+            <p class="price"><b data-price="shop">₦8,000</b><small>per technician a month</small></p>
+            <p class="small muted">or ₦80,000 a year</p>
             <p class="body">For repair shops, refurbishers, schools and IT teams.</p>
             <ul class="ticks">
               <li>Everything in Pro</li>
