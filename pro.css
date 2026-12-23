@@ -1,0 +1,253 @@
+/* The probe Pro page. Builds on styles.css. */
+
+.pro-hero {
+  padding-bottom: 110px !important;
+}
+.pro-hero .eyebrow {
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.plans-head {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  padding: 0 32px 36px;
+  border-inline: 0 !important;
+}
+.plans-note {
+  display: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--mint);
+  color: var(--mint-ink);
+}
+#plans[data-ready='false'] .plans-note {
+  display: block;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 20px;
+  align-items: start;
+  padding: 0 32px;
+  border-inline: 0 !important;
+}
+.plan {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--line-l);
+  border-radius: 24px;
+  padding: 32px 28px;
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+.plan h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+}
+.plan-pro {
+  background: var(--ink);
+  color: var(--text-d);
+  border-color: transparent;
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.45);
+}
+.plan-pro .body,
+.plan-pro .muted {
+  color: var(--muted-d);
+}
+.plan-flag {
+  position: absolute;
+  top: -12px;
+  right: 24px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--red);
+  color: var(--white);
+}
+.plan-flag.dark {
+  background: var(--ink);
+}
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.price b {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 44px;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.price small {
+  font-size: 14px;
+  color: var(--muted-l);
+}
+.options {
+  width: 100%;
+  display: grid;
+  gap: 10px;
+}
+.option {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.option span {
+  font-weight: 600;
+}
+.option b {
+  grid-row: span 2;
+  align-self: center;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+.option small {
+  font-size: 13px;
+  color: var(--muted-d);
+}
+#plans[data-ready='false'] [data-price] {
+  font-size: 18px;
+  color: var(--muted-d);
+}
+#plans[data-ready='false'] .plan:not(.plan-pro) [data-price] {
+  color: var(--muted-l);
+}
+
+.ticks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--muted-l);
+}
+.ticks li {
+  position: relative;
+  padding-left: 26px;
+}
+.ticks li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--mint) no-repeat center / 10px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%232e7a47' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.ticks.pro {
+  color: var(--muted-d);
+}
+.ticks.pro b {
+  color: var(--text-d);
+  font-weight: 600;
+}
+.ticks.pro li::before {
+  background-color: rgba(143, 211, 160, 0.18);
+}
+.ticks li.soon::after,
+.soon-tag {
+  content: 'Soon';
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #ececf0;
+  color: var(--muted-l);
+}
+
+.buy-section {
+  padding-top: 40px !important;
+}
+.buy {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+  padding: 0 32px;
+  border-inline: 0 !important;
+}
+.steps-list {
+  counter-reset: step;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+.steps-list li {
+  counter-increment: step;
+  position: relative;
+  padding: 18px 20px 18px 64px;
+  border-radius: 18px;
+  background: var(--white);
+  border: 1px solid var(--line-l);
+  color: var(--muted-l);
+  font-size: 15px;
+}
+.steps-list li b {
+  color: var(--text-l);
+}
+.steps-list li::before {
+  content: counter(step);
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  background: var(--red);
+  color: var(--white);
+}
+#buy[data-ready='false'] .bank {
+  display: none;
+}
+#buy[data-ready='true'] .bank-pending {
+  display: none;
+}
+
+.faq-section {
+  padding-top: 40px !important;
+}
+
+@media (max-width: 960px) {
+  .plans,
+  .buy {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+  .plans-head {
+    padding: 0 0 28px;
+  }
+  .plan-pro {
+    order: -1;
+  }
+}
+
+/* The FAQ here has no picture beside it. */
+.faq-section .faq {
+  grid-template-columns: 1fr;
+}
+.faq-section .faq-list {
+  max-width: 860px;
+}

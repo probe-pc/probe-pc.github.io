@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>probe Pro</title>
+    <meta name="description" content="probe Pro unlocks the measured tests: screen, memory, graphics, performance, drive speed and battery drain. A 7-day pass, monthly or yearly, and a Shop plan for repair shops." />
+    <meta name="theme-color" content="#111111" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="pro.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" data-nav>
+      <div class="frame nav-inner">
+        <a class="brand" href="index.html" aria-label="probe home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark" /></svg>
+          <span>probe</span>
+        </a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html#why">Why probe</a>
+          <a href="index.html#checks">What it checks</a>
+          <a href="index.html#tests">Hands-on tests</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="pro.html" aria-current="page">Pro</a>
+          <a href="donate.html">Donate</a>
+        </nav>
+        <a class="star-btn" href="#" data-repo aria-label="Star probe on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star" /></svg>Star<b data-stars hidden></b>
+        </a>
+        <a class="pill pill-light nav-cta" href="index.html#download">Download</a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero dark pro-hero" id="top">
+        <div class="hero-grid" aria-hidden="true" data-twinkle></div>
+        <div class="frame hero-inner">
+          <p class="eyebrow reveal" data-reveal><svg viewBox="0 0 24 24"><use href="#i-lock" /></svg>probe Pro</p>
+          <h1 class="display reveal" data-reveal>Test the parts that <span class="accent">cost the most</span></h1>
+          <p class="lede reveal" data-reveal style="--d: 0.08s">
+            The scan and the quick tests are free. Pro adds the measured tests that catch a dim screen, faulty memory, an
+            overheating chip, a slow drive and a battery that dies in an hour.
+          </p>
+          <div class="hero-actions reveal" data-reveal style="--d: 0.16s">
+            <a class="pill pill-red" href="#plans">See plans</a>
+            <a class="pill pill-ghost" href="#buy">How to buy</a>
+          </div>
+        </div>
+      </section>
+      <div class="stairs" aria-hidden="true" data-stairs><i></i><i></i><i></i></div>
+
+      <!-- ======================================================== plans -->
+      <!--
+        Prices: replace each "Soon" below with the price (for example ₦2,500),
+        then change data-ready="false" to "true" on <section id="plans">.
+      -->
+      <section class="light" id="plans" data-ready="false">
+        <div class="frame plans-head">
+          <p class="eyebrow reveal" data-reveal><svg viewBox="0 0 24 24"><use href="#i-check" /></svg>Plans</p>
+          <h2 class="h2 reveal" data-reveal>Free to check.<br />Pro when it <span class="accent">matters</span>.</h2>
+          <p class="body muted plans-note">Prices are being set. Pro is launching soon.</p>
+        </div>
+        <div class="frame plans">
+          <article class="plan reveal" data-reveal>
+            <h3>Free</h3>
+            <p class="price"><b>0</b></p>
+            <p class="body">Everything you need for a first look.</p>
+            <ul class="ticks">
+              <li>Full scan and condition score</li>
+              <li>Drive health, battery wear and ownership locks</li>
+              <li>Windows 11 readiness</li>
+              <li>Keyboard, touchpad and mouse</li>
+              <li>Speakers, webcam and microphone</li>
+              <li>Wi-Fi, Bluetooth and USB ports</li>
+              <li>Charger and physical inspection</li>
+              <li>Seller's report with QR code</li>
+            </ul>
+            <a class="pill pill-dark" href="index.html#download">Download free</a>
+          </article>
+
+          <article class="plan plan-pro reveal" data-reveal style="--d: 0.08s">
+            <span class="plan-flag">For buyers</span>
+            <h3>Pro</h3>
+            <div class="options">
+              <div class="option"><span>7-day pass</span><b data-price="pass">Soon</b><small>One purchase, one week</small></div>
+              <div class="option"><span>Monthly</span><b data-price="month">Soon</b><small>For regular buyers</small></div>
+              <div class="option"><span>Yearly</span><b data-price="year">Soon</b><small>Best value</small></div>
+            </div>
+            <p class="body">Everything in Free, plus the six measured tests:</p>
+            <ul class="ticks pro">
+              <li><b>Screen:</b> dead pixels, bright patches and lines</li>
+              <li><b>Memory (RAM):</b> faulty modules that cause crashes</li>
+              <li><b>Graphics under load:</b> overheating, glitches, driver crashes</li>
+              <li><b>Performance under load:</b> slowing down when hot</li>
+              <li><b>Drive read speed:</b> a drive slower than it should be</li>
+              <li><b>Battery drain:</b> real running time, unplugged</li>
+            </ul>
+            <p class="small muted">One key works on the computer you are checking, then moves with you to the next.</p>
+            <a class="pill pill-red" href="#buy">Get Pro</a>
+          </article>
+
+          <article class="plan reveal" data-reveal style="--d: 0.16s">
+            <span class="plan-flag dark">For businesses</span>
+            <h3>Shop</h3>
+            <p class="price"><b data-price="shop">Soon</b><small>per technician</small></p>
+            <p class="body">For repair shops, refurbishers, schools and IT teams.</p>
+            <ul class="ticks">
+              <li>Everything in Pro</li>
+              <li>Up to 5 computers at once on one key</li>
+              <li>Team scan history and "seen before?" checks</li>
+              <li class="soon">Verified, branded seller reports</li>
+              <li class="soon">Inventory, labels and spreadsheet export</li>
+            </ul>
+            <p class="small muted"><span class="soon-tag">Soon</span> marks features on the way.</p>
+            <a class="pill pill-dark" href="#buy">Ask about Shop</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========================================================== buy -->
+      <!--
+        Payment: fill in the bank details and the contact below, then change
+        data-ready="false" to "true" on <section id="buy">.
+      -->
+      <section class="light buy-section" id="buy" data-ready="false">
+        <div class="frame plans-head">
+          <p class="eyebrow reveal" data-reveal><svg viewBox="0 0 24 24"><use href="#i-arrow" /></svg>How to buy</p>
+          <h2 class="h2 reveal" data-reveal>Your key in <span class="accent">four steps</span></h2>
+        </div>
+        <div class="frame buy">
+          <ol class="steps-list">
+            <li class="reveal" data-reveal><b>Choose a plan.</b> A 7-day pass is enough to check one computer properly.</li>
+            <li class="reveal" data-reveal style="--d: 0.06s"><b>Pay by bank transfer.</b> Use the reference shown so the payment is matched to you.</li>
+            <li class="reveal" data-reveal style="--d: 0.12s"><b>Send the receipt.</b> Include the plan and the email address for your key.</li>
+            <li class="reveal" data-reveal style="--d: 0.18s"><b>Enter the key in probe.</b> Open a hands-on test marked Pro, choose "Already have a key?" and paste it.</li>
+          </ol>
+          <article class="give-card give-bank pay reveal" data-reveal>
+            <h2>Bank transfer</h2>
+            <dl class="bank">
+              <div><dt>Bank</dt><dd id="pro-bank">BANK NAME</dd></div>
+              <div><dt>Account name</dt><dd id="pro-holder">ACCOUNT NAME</dd></div>
+              <div>
+                <dt>Account number</dt>
+                <dd><span id="pro-number">0000000000</span><button class="copy" data-copy="pro-number" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy" /></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg></button></dd>
+              </div>
+              <div><dt>Reference</dt><dd>probe Pro and your name</dd></div>
+              <div><dt>Send the receipt to</dt><dd id="pro-contact">CONTACT</dd></div>
+            </dl>
+            <p class="bank-pending">Payment details are being set up. Pro is launching soon: download probe now and use the free checks in the meantime.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========================================================== faq -->
+      <section class="light faq-section">
+        <div class="frame plans-head">
+          <p class="eyebrow reveal" data-reveal><svg viewBox="0 0 24 24"><use href="#i-shield" /></svg>Questions</p>
+          <h2 class="h2 reveal" data-reveal>About Pro</h2>
+        </div>
+        <div class="frame faq">
+          <div class="faq-list">
+            <details class="reveal" data-reveal>
+              <summary><span class="faq-meta">Keys</span>Does my key work on the laptop I am checking?</summary>
+              <p>Yes. Enter it in probe on that computer. When you move on, choose "Release this computer" and use the same key on the next one. A computer you never release frees its place by itself after 7 days.</p>
+            </details>
+            <details class="reveal" data-reveal>
+              <summary><span class="faq-meta">Limits</span>How many computers can use one key?</summary>
+              <p>Pro: two at once, and up to ten different computers in 30 days. Shop: five at once and fifty in 30 days. That is plenty for buying, but stops one key being shared around.</p>
+            </details>
+            <details class="reveal" data-reveal>
+              <summary><span class="faq-meta">Offline</span>Does Pro need the internet?</summary>
+              <p>Only to activate the key, and briefly once a week to renew it. Tests run offline, and nothing about the computer you check is sent anywhere.</p>
+            </details>
+            <details class="reveal" data-reveal>
+              <summary><span class="faq-meta">Free</span>What stays free?</summary>
+              <p>The scan, the condition score, drive health, battery wear, ownership locks, Windows 11 readiness, the quick hands-on tests and the seller's report.</p>
+            </details>
+            <details class="reveal" data-reveal>
+              <summary><span class="faq-meta">Privacy</span>What does the licence server know?</summary>
+              <p>A scrambled form of your key and of the computer's id, and when it was last renewed. Not your scans, not serial numbers, not what you tested.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <footer class="footer dark">
+      <div class="frame foot-bottom">
+        <p class="small">© <span data-year>2026</span> probe. Not affiliated with any computer maker.</p>
+        <p class="small"><a href="index.html">Home</a> · <a href="index.html#download">Download</a> · <a href="#" data-repo>Source code</a></p>
+      </div>
+      <p class="wordmark" aria-hidden="true">Thank you</p>
+    </footer>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="8" fill="#111" />
+        <g fill="none" stroke-linecap="round" stroke-width="3.2" transform="rotate(-90 16 16)">
+          <circle cx="16" cy="16" r="10" stroke="#d24a3c" stroke-dasharray="48 63" />
+          <circle cx="16" cy="16" r="5" stroke="#8fd3a0" stroke-dasharray="22 32" />
+        </g>
+      </symbol>
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6Z" fill="none" stroke="currentColor" stroke-width="1.7" /></symbol>
+        <symbol id="i-drive" viewBox="0 0 24 24"><path d="M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5Z M4 14h16 M16.5 16.5h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-battery" viewBox="0 0 24 24"><path d="M3.5 8h14a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5h-14A1.5 1.5 0 0 1 2 14.5v-5A1.5 1.5 0 0 1 3.5 8Z M21.5 10.5v3 M5 11v2 M8 11v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M3.5 6h17a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z M6.5 9.5h.01 M9.5 9.5h.01 M12.5 9.5h.01 M15.5 9.5h.01 M18 9.5h.01 M8 14.5h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0 M5.5 12.5a9.5 9.5 0 0 1 13 0 M8.5 16a5 5 0 0 1 7 0 M12 19.5h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-display" viewBox="0 0 24 24"><path d="M3.5 4.5h17a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-17a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1Z M9 20.5h6 M12 16.5v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.25 4.1 1 5.85L12 16.9l-5.25 2.75 1-5.85L3.5 9.7l5.9-.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h10v11H9Z M5 15V4h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14 M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8Z M4.5 20a7.5 7.5 0 0 1 15 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" /></symbol>
+        <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 4.5a4.5 4.5 0 0 0-4.3 5.8L4 16.5 7.5 20l6.2-6.2a4.5 4.5 0 0 0 5.8-4.3l-2.6 2.6-3-.6-.6-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+        <symbol id="i-boxes" viewBox="0 0 24 24"><path d="M3.5 13h7v7h-7Z M13.5 13h7v7h-7Z M8.5 4h7v7h-7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></symbol>
+        <symbol id="i-school" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5Z M6 11v5c2 2 10 2 12 0v-5 M21.5 9v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" /></symbol>
+        <symbol id="os-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3Z M12 4.3 21 3v8.5h-9Z M3 12.5h7.5v7L3 18.5Z M12 12.5h9V21l-9-1.3Z" fill="currentColor" stroke="none" /></symbol>
+        <symbol id="os-apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.9-.9-3.1-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.4-1-2.4-3.8ZM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3Z" fill="currentColor" stroke="none" /></symbol>
+        <symbol id="os-linux" viewBox="0 0 24 24"><path d="M12 3c-2.2 0-3.2 1.9-3.2 4.2 0 1.5.4 2.4-.6 3.9-1.2 1.8-2.7 3.9-2.7 6.2 0 .9.3 1.6.8 2.1-.6.4-1 .9-.9 1.4.2.8 1.7.8 3 .5 1-.2 1.9-.6 3.6-.6s2.6.4 3.6.6c1.3.3 2.8.3 3-.5.1-.5-.3-1-.9-1.4.5-.5.8-1.2.8-2.1 0-2.3-1.5-4.4-2.7-6.2-1-1.5-.6-2.4-.6-3.9C15.2 4.9 14.2 3 12 3Zm-1.2 4.6a.7.9 0 1 1 0 .01Zm2.4 0a.7.9 0 1 1 0 .01ZM12 9.2c.8 0 1.6.4 1.6.8S12.8 11 12 11s-1.6-.6-1.6-1 .8-.8 1.6-.8Z" fill="currentColor" stroke="none" /></symbol>
+      </g>
+      <!-- Line illustrations, drawn in the template's isometric style. -->
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <symbol id="g-drive" viewBox="0 0 48 48"><path d="M8 14h32v20H8Z M8 27h32 M33 31h.01 M14 19h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></symbol>
+        <symbol id="g-battery" viewBox="0 0 48 48"><path d="M7 16h30v16H7Z M41 21v6 M12 21v6 M17 21v6 M22 21v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></symbol>
+        <symbol id="g-lock" viewBox="0 0 48 48"><path d="M24 6a18 18 0 1 0 0 36a18 18 0 1 0 0-36Z M17 22h14v12H17Z M20 22v-4a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></symbol>
+        <symbol id="g-chip" viewBox="0 0 48 48"><path d="M24 5 41 15v18L24 43 7 33V15Z M24 5v38 M7 15l34 18 M41 15 7 33" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></symbol>
+        <symbol id="iso-scan" viewBox="0 0 220 140">
+          <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+            <path d="M40 80 110 45 180 80 110 115Z" /><path d="M40 80v6l70 35 70-35v-6" />
+            <path d="M70 70 110 50 150 70 110 90Z" opacity=".6" />
+            <path d="M110 45V20l50 25v25" /><path d="M110 20 60 45v25" />
+            <path d="M75 35l35-17 35 17" stroke-dasharray="3 4" opacity=".7" />
+            <circle cx="110" cy="70" r="3" fill="currentColor" />
+          </g>
+        </symbol>
+        <symbol id="iso-test" viewBox="0 0 220 140">
+          <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+            <path d="M30 85 110 45 190 85 110 125Z" /><path d="M30 85v5l80 40 80-40v-5" />
+            <path d="M60 85l20-10 20 10-20 10Z M90 70l20-10 20 10-20 10Z M120 85l20-10 20 10-20 10Z M90 100l20-10 20 10-20 10Z" />
+            <path d="M80 75v-12 M110 60V40 M140 75v-15" stroke-dasharray="2 3" />
+            <circle cx="110" cy="36" r="4" /><circle cx="80" cy="59" r="3" /><circle cx="140" cy="56" r="3" />
+          </g>
+        </symbol>
+        <symbol id="iso-decide" viewBox="0 0 220 140">
+          <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+            <path d="M50 90 110 60 170 90 110 120Z" /><path d="M50 90v5l60 30 60-30v-5" />
+            <path d="M110 25a26 26 0 1 0 0.1 0" /><path d="M110 25a26 26 0 0 1 22 40" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M100 52l7 7 13-14" stroke-width="2" stroke-linecap="round" />
+          </g>
+        </symbol>
+      </g>
+    </svg>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
